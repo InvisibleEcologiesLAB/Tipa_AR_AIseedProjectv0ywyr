@@ -1,1 +1,0 @@
-# Tipa_AR_AIseedProjectv0ywyr
